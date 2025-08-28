@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\vehicleleaseapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\vehicleleaseapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\models\\vehicledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\models\\vehicledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|c:\\users\\lenovo\\source\\repos\\vehicleleaseapi\\vehicleleaseapi\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D21840-D5E7-48F6-9013-8654539FFC5E}|VehicleLeaseAPI\\VehicleLeaseAPI.csproj|solutionrelative:vehicleleaseapi\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Program.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Program.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T00:04:20.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:52:49.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\appsettings.json",
+              "RelativeToolTip": "VehicleLeaseAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T00:03:57.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T00:47:24.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BranchController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\BranchController.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Controllers\\BranchController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\BranchController.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Controllers\\BranchController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T00:58:33.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Controllers\\VehicleController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Controllers\\VehicleController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T01:01:40.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Models\\Branch.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Branch.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Models\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:49:30.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T00:59:26.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SupplierController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\SupplierController.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Controllers\\SupplierController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\SupplierController.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Controllers\\SupplierController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T00:57:21.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DriverController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\DriverController.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Controllers\\DriverController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Controllers\\DriverController.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Controllers\\DriverController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T01:00:39.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VehicleLeaseAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\VehicleLeaseAPI.csproj",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\VehicleLeaseAPI.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\VehicleLeaseAPI.csproj",
+              "RelativeToolTip": "VehicleLeaseAPI\\VehicleLeaseAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-23T00:15:28.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Client.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:50:37.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VehicleDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\VehicleDto.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Models\\VehicleDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\VehicleDto.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Models\\VehicleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T02:27:00.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Vehicle.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Models\\Vehicle.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:51:56.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Models\\Supplier.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Supplier.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:48:51.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Driver.cs",
+              "RelativeDocumentMoniker": "VehicleLeaseAPI\\Models\\Driver.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\VehicleLeaseAPI\\VehicleLeaseAPI\\Models\\Driver.cs",
+              "RelativeToolTip": "VehicleLeaseAPI\\Models\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:51:06.632Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
